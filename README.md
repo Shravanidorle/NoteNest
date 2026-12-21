@@ -87,7 +87,7 @@ NoteNest/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shravanidorle/NoteNest.git
 cd NoteNest
 ```
 
@@ -124,7 +124,7 @@ Replace the MongoDB URI with your own Atlas connection string. Never upload actu
 
 ### 4. Run the Application
 
-Open two terminals from the project root.
+Open two terminals from the project root
 
 **Terminal 1 – Backend**
 
